@@ -1,4 +1,4 @@
-name: Push Main Only
+name: Push Main1 Only
 
 on:
   push:
