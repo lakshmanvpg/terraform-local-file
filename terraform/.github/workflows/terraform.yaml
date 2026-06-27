@@ -1,0 +1,11 @@
+name: Simple Push
+
+on:
+  push:
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - run: echo "Push Event Triggered"
