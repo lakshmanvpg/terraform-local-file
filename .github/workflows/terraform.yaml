@@ -1,9 +1,7 @@
 name: Push Main Only
 
 on:
-  push:
-    branches:
-      - main
+  push
 
 jobs:
 
