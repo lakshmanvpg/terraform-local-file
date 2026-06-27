@@ -1,11 +1,16 @@
-name: Simple Push
+name: Push Main Only
 
 on:
   push:
+    branches:
+      - main
 
 jobs:
-  demo:
+
+  test:
     runs-on: ubuntu-latest
 
     steps:
-      - run: echo "Push Event Triggered"
+
+      - name: Print Message
+        run: echo "Pushed to main branch"
